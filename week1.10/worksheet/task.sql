@@ -19,7 +19,7 @@ ORDER BY COUNT(*) DESC, members.last_name ASC;
 
 -- W3
 
-SELECT trips.trip_id, members.last_name, stations.name, trips.duration_mins, 
+SELECT trips.trip_id, members.last_name, stations.name, trips.duration_mins
 FROM trips
 JOIN members ON trips.member_id = members.member_id
 JOIN stations ON trips.start_station = stations.station_id
