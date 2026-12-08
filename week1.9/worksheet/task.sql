@@ -1,3 +1,3 @@
--- add tasks below
+-- adSELECT capacity FROM stations WHERE name = 'Royal Armouries';d tasks below
 -- sqlite3 database_file.db to open the database
 -- .read sql_file.sql to run the queries
